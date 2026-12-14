@@ -1,0 +1,6 @@
+upstream/
+*.rom
+*.log
+dmi_*.txt
+build/
+out/
